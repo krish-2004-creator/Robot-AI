@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Build Artifacts
+build/
+dist/
+*.spec
+__pycache__/
+
+# Python
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
